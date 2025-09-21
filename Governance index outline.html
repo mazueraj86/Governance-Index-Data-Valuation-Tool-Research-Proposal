@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Governance Multiplier</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .container {
+            max-width: 48rem;
+        }
+        /* Custom styles for subtle visual elements */
+        .key-point-box {
+            @apply p-4 rounded-lg bg-blue-50 text-blue-800 font-semibold;
+        }
+        .value-bar-container {
+            @apply w-full bg-gray-200 rounded-full h-4 mb-2;
+        }
+        .value-bar {
+            @apply bg-blue-500 h-4 rounded-full transition-all duration-500 ease-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-8 sm:p-12">
+    <div class="container mx-auto bg-white shadow-lg rounded-xl overflow-hidden p-8">
+        <header class="mb-8 text-center">
+            <h1 class="text-4xl font-extrabold text-gray-900 mb-2">The Governance Multiplier</h1>
+            <p class="text-xl text-gray-600">A Foundational Concept for Data Valuation</p>
+        </header>
+
+        <main class="space-y-10 text-gray-700">
+            <section>
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-gray-200 pb-2">1. What is the Governance Multiplier?</h2>
+                <p>
+                    The <b>Governance Multiplier</b> is a quantitative tool used to adjust a data project's financial value based on the maturity of its data governance. It provides a numerical score for the project's data quality, security, and integrity, which directly impacts its final Net Present Value (NPV).
+                </p>
+                <p class="mt-4">
+                    A project's technical and financial benefits may look strong on paper, but without good governance, its real-world value is diminished. The Governance Multiplier bridges this gap by directly linking the project's governance practices to its ultimate financial value.
+                </p>
+
+                <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="key-point-box">
+                        Ensures Data Reliability & Trust
+                    </div>
+                    <div class="key-point-box">
+                        Mitigates Project Risks
+                    </div>
+                    <div class="key-point-box">
+                        Optimizes Long-Term Value
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-gray-200 pb-2">2. How the Score is Calculated</h2>
+                <p>
+                    The multiplier operates on a scale from 1.0 to 10.0, where a higher score reflects better governance. A score is determined by evaluating key areas of data management, such as data quality, security, and accessibility. The baseline for a successful project is a score of 5.0, which translates to a multiplier of 1.0 (no change to the NPV).
+                </p>
+                <p class="mt-4">
+                    The final adjusted NPV is calculated using the following formula:
+                </p>
+                <div class="bg-gray-100 p-4 rounded-lg mt-4 text-center">
+                    <pre class="text-lg font-mono text-gray-800">NPV_Adjusted = NPV_Calculated x (Governance Score / 5.0)</pre>
+                </div>
+                <p class="mt-4">
+                    This formula ensures that a project’s value is directly tied to the integrity of the data that underpins it. Consider a project with a calculated NPV of $1,000,000:
+                </p>
+                
+                <div class="mt-6 space-y-4">
+                    <div class="bg-green-50 p-4 rounded-lg shadow-sm">
+                        <p class="font-semibold text-green-800">Scenario 1: Strong Governance (Score 8.0)</p>
+                        <div class="value-bar-container mt-2">
+                            <div class="value-bar bg-green-500" style="width: 80%;"></div>
+                        </div>
+                        <p class="text-sm text-gray-700">Adjusted NPV: $1,000,000 x (8.0/5.0) = <b class="text-green-700">$1,600,000</b></p>
+                    </div>
+
+                    <div class="bg-red-50 p-4 rounded-lg shadow-sm">
+                        <p class="font-semibold text-red-800">Scenario 2: Weak Governance (Score 2.0)</p>
+                        <div class="value-bar-container mt-2">
+                            <div class="value-bar bg-red-500" style="width: 20%;"></div>
+                        </div>
+                        <p class="text-sm text-gray-700">Adjusted NPV: $1,000,000 x (2.0/5.0) = <b class="text-red-700">$400,000</b></p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-gray-200 pb-2">3. Limitations</h2>
+                <p>
+                    While the Governance Multiplier is a powerful tool for holistic data valuation, it is subject to several inherent limitations.
+                </p>
+                <ul class="list-disc list-inside mt-4 space-y-2">
+                    <li><b>Subjectivity of Scoring</b>: The assignment of a governance score relies on qualitative assessments and expert judgment, which can introduce a degree of subjectivity. Different evaluators may arrive at slightly different scores.</li>
+                    <li><b>Data Availability and Quality</b>: The accuracy of the multiplier's input is dependent on the availability and reliability of the data used to assess governance metrics. In projects with poor documentation, this can be a challenge.</li>
+                    <li><b>Simplification</b>: The model simplifies a complex ecosystem of data governance into a single numerical score. It may not capture all the nuances of a project's unique governance environment.</li>
+                    <li><b>Dynamic Nature of Governance</b>: The score represents a snapshot in time. A project's governance can evolve throughout its lifecycle, which is not fully reflected by a static multiplier.</li>
+                </ul>
+            </section>
+        </main>
+        
+        <footer class="text-center text-gray-500 text-sm mt-12">
+            <p>&copy; 2025 Queensland Government. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
